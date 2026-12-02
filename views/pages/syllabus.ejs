@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <style>
+    #Web-Dev, #CD, #GI, #CO, #GB, #CF, #Inter, #AH, #GAIP, #TAI, #LP, #DP, #AP, #OCP {
+      color: #D93A00;
+    }
+    #tbl-bg {
+      background-color: lightgray;
+    }
+    body {
+      font-family: Verdana;
+    }
+  </style>
+  <head>
+    <meta charset="UTF-8">
+    <title>ECCS 2441 - Web Development Syllabus</title>
+  </head>
+<body>
+<center>
+<h1 id="Web-Dev">ECCS 2441: Web Development</h1>
+<p><i>or, bettering our world through Web Development.</i></p>
+<center><img src="https://www.onu.edu/sites/default/files/2024-09/onu_news.jpg" alt="A beautiful ONU campus scenery" width= "400"></center>
+<p>Ohio Northern University, Fall 2026</p>
+<p><b>Dr. Ian Kropp</b></p>
+</center>
+<h2 id="CD"><u>Course Description</u></h2>
+<p>
+    Software development languages, tools, and techniques for full stack web 
+    development. Front end development fundamentals, including HTML, CSS, and 
+    client-side JavaScript. Server-side HTTP fundamentals including server-side
+    JavaScript (Node.js, Express, Sails, and MySQL). Emphasis on accessibility 
+    and real-world business practices. Offered Fall semester.
+</p>
+
+<center>
+<h2 id="GI"><u>General information</u></h2>
+
+<table border="1">
+  <tr>
+    <th>Field</th>
+    <th>Information</th>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Instructor</td>
+    <td>Dr. Ian Kropp</td>
+  </tr>
+  <tr>
+    <td>Email</td>
+    <td><a href="mailto:i-kropp@onu.edu">i-kropp@onu.edu</a></td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Office</td>
+    <td>JLK 242</td>
+  </tr>
+  <tr>
+    <td>Class time/location</td>
+    <td>JLK 307, 9-10AM MWF</td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Drop-in hours (AKA office hours)</td>
+    <td>
+      Monday: 11 AM-12 PM<br>
+      Tuesday: 10-11 AM, 12PM-1PM<br>
+      Wednesday: 11 AM-12 PM<br>
+      Thursday (<a href="https://meet.google.com/uam-ecyu-zmc">remote</a>): 10-11 AM
+    </td>
+  </tr>
+  <tr>
+    <td>Prerequisite/corequisite</td>
+    <td>ECCS 1611: Introductory Programming</td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Course website</td>
+    <td><a href="https://onu.instructure.com/courses/15302">This Canvas page</a></td>
+  </tr>
+  <tr>
+    <td>Do I need a textbook?</td>
+    <td>No!</td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Mini-midterms</td>
+    <td>
+      Midterm 1: September 23rd<br>
+      Midterm 2: October 21st<br>
+      Midterm 3: November 18th
+    </td>
+  </tr>
+  <tr>
+    <td>Final project presentation</td>
+    <td>During our final exam time slot: <a href="https://my.onu.edu/registrar/final_exams">Friday, December 18th from 9:15 AM to 11:45AM</a> (Sorry, folks)</td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>What assignments are due?</td>
+    <td>Either look at the <a href="https://onu.instructure.com/courses/15302/assignments">assignment page</a> or your personal <a href="https://onu.instructure.com/calendar">calendar</a></td>
+  </tr>
+  <tr>
+    <td>CRN</td>
+    <td>24997</td>
+  </tr>
+</table>
+</center>
+
+<h2 id="CO"><u>Course Objectives</u></h2>
+<p>By the end of this semester, you should be able to:</p>
+<ol>
+  <li>
+    Work with ambiguous client requirements in order to create a full stack web 
+    application
+  </li>
+  <li>Debug broken websites</li>
+  <li>Create accessible web applications</li>
+  <li>Understand the basics of containerization</li>
+  <li>
+    Understand the basics of front-end development well enough to be able to 
+    create a page in:
+    <ol type="a">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Front-end JavaScript</li>
+    </ol>
+  </li>
+  <li>Understand HTTP well enough to
+    <ol type="a">
+      <li>Write and use REST API calls to client specifications</li>
+      <li>Choose the appropriate HTTP method for appropriate scenarios</li>
+      <li>Describe to a lay person the benefits of HTTPS</li>
+    </ol>
+  </li>
+  <li>Understand full-stack application architecture such that you can:
+    <ol type="a">
+      <li>Describe MVC to a peer</li>
+      <li>Use a templating language to insert data into a web page</li>
+      <li>Create a Sails application to host a MVC application</li>
+      <li>Understand how relational databases are abstracted by ORM</li>
+    </ol>
+  </li>
+</ol>
+
+<center>
+<h2 id="GB"><u>Grade breakdown</u></h2>
+
+<table border="1">
+  <tr>
+    <th>Assessment</th>
+    <th>Weight</th>
+    <th>Description</th>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Bi-weekly assignments</td>
+    <td>10%</td>
+    <td>Basic coding assignments, completed individually</td>
+  </tr>
+  <tr>
+    <td>Bi-weekly quizzes</td>
+    <td>10%</td>
+    <td>Short answer quizzes to help you keep up with material</td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Bi-weekly coding interviews</td>
+    <td>10%</td>
+    <td>
+        Simple 3 to 5-minute coding interviews, similar to what you might 
+        experience at a job interview.
+    </td>
+  </tr>
+  <tr>
+    <td>Mini midterms</td>
+    <td>35%</td>
+    <td>Three non-cumulative midterms</td>
+  </tr>
+  <tr id="tbl-bg">
+    <td>Final Project</td>
+    <td>35%</td>
+    <td>
+        This final project will join all of the homework assignments into one 
+        final product. You will be creating a full MVC application using MySQL, 
+        Express, Sails, Pug, HTML, and CSS.
+    </td>
+  </tr>
+</table>
+</center>
+
+<h2 id="CF"><u>Course Format</u></h2>
+<p>This course goes beyond the traditional lecture format, and will at times include:</p>
+<ul>
+  <li>Lab-based lectures</li>
+  <li>Student lead learning</li>
+  <li>Ambiguous real-world engineering problems</li>
+  <li>Interviews</li>
+</ul>
+
+<h2 id="Inter"><u>Interviews</u></h2>
+<p>
+    Every two weeks, you will have a one-on-one interview with me or a TA. These 
+    will include a short question to measure your comprehension of the material 
+    so far. Attendance is mandatory, unless a valid reason is given 24 hours 
+    before the interview date. No shows will receive 0 points on the interview. 
+    The interview grade will be comprised of three sections:
+</p>
+<ul>
+  <li>2 points: Attendance to interview</li>
+  <li>4 points: Interview performance</li>
+  <li>4 points: Code review</li>
+</ul>
+
+<h2 id="AH"><u>Academic Honesty</u></h2>
+<p>
+    For individual assignments, I expect you to complete the work entirely by 
+    yourself. Passing someone else's work as your own will not be tolerated. 
+    However, I encourage you to discuss course topics with me or your peers! 
+    Often all it takes to understand a topic is to talk it through with someone 
+    else. If you're unclear about this distinction, I'd be happy to talk it over
+    with you.
+</p>
+
+<h2 id="GAIP"><u>Generative AI policy</u></h2>
+<p>
+    In this course, generative AI is permitted in certain contexts, and each 
+    assignment will clearly state whether or not it is permitted. I will denote 
+    assignments with color codes to denote whether or not AI is allowed.
+</p>
+
+<h3 id="TAI"><u>What does "thoughtful" AI use look like?</u></h3>
+<p>
+    For assignments that are marked "orange," you may use generative AI tools, 
+    such as ChatGPT, thoughtfully. These tools can be extremely beneficial to 
+    learning and coding. In fact, I encourage you to use generative AI for the 
+    following use cases:
+</p>
+<ul>
+  <li>As a virtual tutor to clarify course concepts
+    <ul>
+      <li>e.g., how do I import CSS into my web page?</li>
+      <li>e.g., why is HTTPS an important protocol?</li>
+    </ul>
+  </li>
+  <li>As a code reviewer
+    <ul>
+      <li>i.e., pasting your code into a chat service to get feedback on your code</li>
+    </ul>
+  </li>
+  <li>Explaining code snippets that you don't understand
+    <ul>
+      <li>e.g., "why does every web page start with '&lt;!DOCTYPE html&gt;'?"</li>
+    </ul>
+  </li>
+</ul>
+<p>
+    On the other hand, generative AI output is often incorrect, so I encourage 
+    you to cross reference its output. Also, just as you shouldn't copy off of 
+    a fellow student, don't copy off of ChatGPT. In short, avoid:
+</p>
+<ul>
+  <li>Directly copying and pasting entire programs from generative AI models</li>
+  <li>Using code from generative AI models that you don't understand.</li>
+</ul>
+<p>
+    In other words, treat generative AI as a classmate: someone you can discuss 
+    course topics with, but don't copy and paste their work or copy off of their
+    work during an exam. Another good rule of thumb is: if you couldn't code it, 
+    don't have AI code it for you.
+</p>
+
+<h2 id="LP"><u>Late policy</u></h2>
+
+<p>
+  If you feel that you cannot finish an assignment well before the due date, 
+  then please contact me, and we can discuss whether or not an extension is 
+  feasible. You must contact far ahead of the due date (i.e., don't wait until
+  5 minutes before the assignment due date). Extensions will ultimately be 
+  under my discretion. Examples of excuses are:
+</p>
+<ul>
+  <li>Family emergencies</li>
+  <li>Health emergencies</li>
+  <li>Extraordinary work loads</li>
+</ul>
+<p>
+  You can have 1 freebie assignment extension that you may use to add 
+  <em>one extra week</em> to any assignment without any excuse. Use this 
+  wisely!
+</p>
+<p>All unexcused assignment grades will be reduced by 30% every day past its due date.</p>
+<p>
+  If a student cannot make it to a quiz or an exam, they must let Dr. Kropp 
+  know 24 hours before the exam or quiz. Students who don't show up for exams 
+  without an excuse will receive a 30% penalty per day past the exam or quiz date.
+</p>
+
+<h2 id="DP"><u>Device policy</u></h2>
+<p>
+    Cell phone use is allowed during class, and laptops are to be used for note 
+    taking and coding purposes only. My rule of thumb is to imagine you're in 
+    industry. Will the person overtly watching TikTok or shopping on Amazon 
+    during meetings get a promotion? Unlikely. If you need to make an important 
+    call, or simply feel like you're going to fall asleep, feel free to take a 
+    walk in the hallway during lectures to get some air.
+</p>
+
+<p>
+    To help encourage good practices, I'm going to keep a rough count of whenever
+    I see students a) on their phones, b) using their computers for anything 
+    other than notetaking/relevant coding, or c) doing homework for other 
+    classes. If the whole class can stay under 5 instances over the semester, I 
+    will drop the lowest assignment grade.
+</p>
+
+<h2 id="AP"><u>Attendance policy</u></h2>
+<p>
+    You are expected to attend every lecture. Roughly once a week we will do an 
+    exercise, and you will have to submit work for that exercise. If you get 
+    less than 60% of these exercises completed, you will receive a 10% penalty 
+    on your final grade.
+</p>
+
+<h2 id="OCP"><u>Other Course policies</u></h2>
+<p>
+    See ONU common course policies 
+    <a href="https://my.onu.edu/registrars_office/policies">here</a>.
+</p>
+<img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/ohio-northern.svg" alt="ONU Logo">
+
+</body>
+</html>
+
+<!--
+  Works Cited:
+  - https://www.w3schools.com/html/default.asp
+
+-->
