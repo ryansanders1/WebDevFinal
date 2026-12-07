@@ -20,11 +20,13 @@ module.exports.routes = {
   ***************************************************************************/
 
   '/': { view: 'pages/homepage' },
-  'GET /syllabus' : {view: 'pages/syllabus'},
-  'GET /blog' : {view: 'pages/blog'},
-  'POST /new-post' : {action: 'blog/create'},
-  'GET /edit-post' : {action: 'blog/edit'},
-  'POST /delete-post' : {action: 'blog/delete'},
+  'GET /syllabus': { view: 'pages/syllabus' },
+  'GET /blog': { action: 'blog/list' },
+  'GET /new-post': { view: 'pages/new-post' },
+  'POST /new-post': { action: 'blog/create' },
+  'GET /edit-post': { action: 'blog/edit' },
+  'POST /update-post' : { action: 'blog/update' },
+  'POST /delete-post': { action: 'blog/delete' },
 
 
   /***************************************************************************
