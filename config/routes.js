@@ -22,7 +22,9 @@ module.exports.routes = {
   '/': { view: 'pages/homepage' },
   'GET /syllabus' : {view: 'pages/syllabus'},
   'GET /blog' : {view: 'pages/blog'},
-  'POST /create-blog' : {action: 'blog/create'},
+  'POST /new-post' : {action: 'blog/create'},
+  'GET /edit-post' : {action: 'blog/edit'},
+  'POST /delete-post' : {action: 'blog/delete'},
 
 
   /***************************************************************************
