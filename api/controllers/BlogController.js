@@ -32,7 +32,10 @@ module.exports = {
   },
 
   delete: async function (req, res) {
-    await Blog.destroyOne({ id: req.param('id') });
+    const id = req.param('id');
+    if (!id) return res.badRequest('Missing post id');
+
+    await Blog.destroyOne({ id });
     return res.redirect('/blog');
   }
 };
