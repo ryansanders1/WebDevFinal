@@ -1,17 +1,33 @@
 /* Footer */
-.three-columns {
+.site-footer {
+    margin-top: 20px;
+    border-top: 2px solid darkslategrey;
+}
+
+.site-footer .three-columns {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+    align-items: start;
+    padding: 12px 20px;
     background-color: darkgrey;
+    text-align: center;
 }
-
-#title {
+.site-footer h3 {
     font-size: 0.7rem;
+    margin: 0 0 10px 0;
 }
 
-#info {
+.site-footer p {
     font-size: 0.6rem;
+    line-height: 1.3;
+    margin: 0 0 8px 0;
+    max-width: none;
+}
+
+.site-footer img{
+    width: 200px;
+    max-width: 100%;
 }
 
 /* Header */

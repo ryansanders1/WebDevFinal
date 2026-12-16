@@ -43,7 +43,12 @@
       <link rel="stylesheet" href="/styles/styles.css">
       <!--STYLES END-->
 </head>
-
+<style>
+  /* Stupid fix so there isnt a white border in blog page */
+  body { 
+    margin: 0;
+  }
+</style>
 <body>
   <%- body %>
 
@@ -71,25 +76,26 @@
     -->
 
     <!--TEMPLATES-->
-    <hr>
+    <footer class="site-footer">
     <div class="three-columns">
-      <div><center>
-        <h3 id="title">Website for Dr. Ian Kropp</h3>
-        <p id="info">i-kropp@onu.edu</p>
-        <p id="info">Assistant Professor of Computer Science</p>
-        <p id="info">Electrical & Computer Engineering and Computer Science (ECCS) Department</p>
-        <p id="info">Ohio Northern University</p>
-      </div></center>
-      <div><center>
-        <h3 id="title">Designed by Ryan Sanders</h3>
-        <p id="info">r-sanders.1@onu.edu</p>
-        <p id="info">Computer Science Student-athelete</p>
-        <p id="info">Ohio Northern University</p>
-      </div></center>
-      <div><center>
-        <img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/ohio-northern.svg" alt="ONU Logo" style="width: 200px">
-      </div></center>
+      <div>
+        <h3>Website for Dr. Ian Kropp</h3>
+        <p>i-kropp@onu.edu</p>
+        <p>Assistant Professor of Computer Science</p>
+        <p>Electrical & Computer Engineering and Computer Science (ECCS) Department</p>
+        <p>Ohio Northern University</p>
+      </div>
+      <div>
+        <h3>Designed by Ryan Sanders</h3>
+        <p>r-sanders.1@onu.edu</p>
+        <p>Computer Science Student-athelete</p>
+        <p>Ohio Northern University</p>
+      </div>
+      <div>
+        <img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/ohio-northern.svg" alt="ONU Logo">
+      </div>
     </div>
+    </footer>
     <!--TEMPLATES END-->
 
 
