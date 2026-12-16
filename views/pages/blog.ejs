@@ -26,10 +26,5 @@
   <article class="post">
     <h2><%= post.title %></h2>
     <p><%= post.text %></p>
-    <a href="/edit-post?id=<%= post.id %>">Edit</a>
-    <form action="/delete-post" method="POST">
-      <input type="hidden" name="id" value="<%= post.id %>">
-      <button type="submit">Delete</button>
-    </form>
   </article>
 <% }) %>

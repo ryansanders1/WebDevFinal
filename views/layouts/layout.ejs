@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Web Development</title>
-    <!-- Viewport mobile tag for sensible mobile support -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 
-    <%/* If you want to discourage search engines from indexing this site, uncomment the following line: */%>
-    <%/* <meta name="robots" content="noindex"> */%>
+<head>
+  <title>Web Development</title>
+  <!-- Viewport mobile tag for sensible mobile support -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 
-    <h2 style="border-bottom: 2px solid black;"><a href="/">Homepage</a><a href="/syllabus"> Syllabus</a>
-      <a href="/blog"> Blog</a></h2>
+  <% /* If you want to discourage search engines from indexing this site, uncomment the following line: */%>
+    <% /* <meta name="robots" content="noindex"> */%>
+
+      <h2 id="header">
+        <a href="/">Homepage</a>
+        <a href="/syllabus"> Syllabus</a>
+        <a href="/blog"> Blog</a>
+        </center>
+      </h2>
 
 
-    <!--
+      <!--
         Stylesheets and Preprocessors
         ==============================
 
@@ -33,13 +38,14 @@
             + Use a different or additional preprocessor, like SASS, SCSS or Stylus
     -->
 
-    <!--STYLES-->
-    <link rel="stylesheet" href="/styles/importer.css">
-    <!--STYLES END-->
-  </head>
+      <!--STYLES-->
+      <link rel="stylesheet" href="/styles/importer.css">
+      <link rel="stylesheet" href="/styles/styles.css">
+      <!--STYLES END-->
+</head>
 
-  <body>
-    <%- body %>
+<body>
+  <%- body %>
 
 
 
@@ -65,7 +71,25 @@
     -->
 
     <!--TEMPLATES-->
-    <p>Footer Placeholder</p>
+    <hr>
+    <div class="three-columns">
+      <div><center>
+        <h3 id="title">Website for Dr. Ian Kropp</h3>
+        <p id="info">i-kropp@onu.edu</p>
+        <p id="info">Assistant Professor of Computer Science</p>
+        <p id="info">Electrical & Computer Engineering and Computer Science (ECCS) Department</p>
+        <p id="info">Ohio Northern University</p>
+      </div></center>
+      <div><center>
+        <h3 id="title">Designed by Ryan Sanders</h3>
+        <p id="info">r-sanders.1@onu.edu</p>
+        <p id="info">Computer Science Student-athelete</p>
+        <p id="info">Ohio Northern University</p>
+      </div></center>
+      <div><center>
+        <img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/ohio-northern.svg" alt="ONU Logo" style="width: 200px">
+      </div></center>
+    </div>
     <!--TEMPLATES END-->
 
 
@@ -111,5 +135,6 @@
     <!--SCRIPTS-->
     <script src="/dependencies/sails.io.js"></script>
     <!--SCRIPTS END-->
-  </body>
+</body>
+
 </html>
