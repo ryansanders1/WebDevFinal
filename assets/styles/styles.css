@@ -3,6 +3,46 @@
     font-size: 0.75rem;
 }
 
+/* Mobile/handhelds */
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 700px) {
+
+    #header {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 16px 12px;
+        font-size: 1em;
+    }
+
+    .site-footer .three-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .title-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .title-row input {
+        width: 100%;
+    }
+
+    .publish-btn {
+        width: 100%;
+    }
+
+    .post-form textarea {
+        height: 220px;
+    }
+
+    .content {
+        padding: 0 12px;
+    }
+}
+
 /* Footer */
 .site-footer {
     margin-top: 20px;
@@ -18,6 +58,7 @@
     background-color: darkgrey;
     text-align: center;
 }
+
 .site-footer h3 {
     font-size: 0.7rem;
     margin: 0 0 10px 0;
@@ -30,7 +71,7 @@
     max-width: none;
 }
 
-.site-footer img{
+.site-footer img {
     width: 200px;
     max-width: 100%;
 }
@@ -59,53 +100,53 @@
 }
 
 /* Edit / New post */
-    .post-form {
-        max-width: 800px;
-    }
+.post-form {
+    max-width: 800px;
+}
 
-    .post-form h3 {
-        font-size: 1.2em;
-        margin: 16px 0 6px 0;
-    }
+.post-form h3 {
+    font-size: 1.2em;
+    margin: 16px 0 6px 0;
+}
 
-    .post-form input,
-    .post-form textarea {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 10px;
-        font-family: Verdana;
-        font-size: 1em;
-        border: 2px solid #333;
-    }
+.post-form input,
+.post-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    font-family: Verdana;
+    font-size: 1em;
+    border: 2px solid #333;
+}
 
-    .post-form textarea {
-        height: 300px;
-        resize: vertical;
-    }
+.post-form textarea {
+    height: 300px;
+    resize: vertical;
+}
 
-    .publish-btn {
-        display: block;
-        width: 50%;
-        margin-top: 16px;
-        padding: 18px;
-        font-size: 1.4em;
-        font-family: Verdana;
-        cursor: pointer;
-    }
+.publish-btn {
+    display: block;
+    width: 50%;
+    margin-top: 16px;
+    padding: 18px;
+    font-size: 1.4em;
+    font-family: Verdana;
+    cursor: pointer;
+}
 
-    /* Move title button to left */
-    .title-row {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        margin-top: 16px;
-    }
+/* Move title button to left */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
 
-    .title-row h3 {
-        margin: 0;
-    }
+.title-row h3 {
+    margin: 0;
+}
 
-    .title-row input {
-        flex: 1;
-        width: auto;
-    }
+.title-row input {
+    flex: 1;
+    width: auto;
+}
