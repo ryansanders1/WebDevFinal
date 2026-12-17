@@ -3,6 +3,11 @@
     font-size: 0.75rem;
 }
 
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 100px
+}
 /* Mobile/handhelds */
 img {
     max-width: 100%;
@@ -10,6 +15,10 @@ img {
 
 @media (max-width: 700px) {
 
+    .content{
+        padding: 0 16px;
+    }
+    
     #header {
         flex-wrap: wrap;
         gap: 20px;
